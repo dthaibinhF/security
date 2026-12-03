@@ -17,13 +17,13 @@ public record Account(
         @NonNull
         String password,
         String email,
+        @NonNull
         String firstName,
         String lastName,
         @NonNull
         LocalDateTime createdAt,
         LocalDateTime updatedAt,
         LocalDateTime deletedAt
-
 ) {
 
 }
