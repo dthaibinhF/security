@@ -1,3 +1,21 @@
 spring:
   application:
     name: security
+
+  profiles:
+    active:
+      - dev
+
+  datasource:
+      url: jdbc:postgresql://localhost:5432/mydatabase
+      username: myuser
+      password: secret
+      driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+      platform: postgres
+      schema-locations: classpath:db/init-schema.sql
+      continue-on-error: false
+      data-locations:
+        - classpath:db/data/seed-account.sql
