@@ -1,4 +1,4 @@
-@NullMarked
+@NullUnmarked
 package com.learning.security.domain;
 
-import org.jspecify.annotations.NullMarked;
+import org.jspecify.annotations.NullUnmarked;
